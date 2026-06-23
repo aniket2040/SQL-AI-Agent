@@ -1,0 +1,7 @@
+[project]
+name = "sql-ai-agent"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain-google-genai>=4.2.5",
+]

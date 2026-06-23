@@ -1,0 +1,46 @@
+# FastAPI Backend
+fastapi
+uvicorn[standard]
+
+# Environment Variables
+python-dotenv
+
+# Database
+sqlalchemy
+psycopg2-binary
+
+# SQL Validation
+sqlglot
+
+# Data Validation
+pydantic
+pydantic-settings
+
+# Azure OpenAI
+openai
+
+# Gemini
+google-genai
+
+# HTTP Requests
+httpx
+requests
+
+# Logging & Utilities
+python-multipart
+
+# Optional Data Processing
+pandas
+
+# Testing
+pytest
+pytest-asyncio
+
+# Development
+black
+isort
+
+langchain
+langchain-core
+langchain-google-genai
+google-generativeai
